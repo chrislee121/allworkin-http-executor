@@ -1,0 +1,49 @@
+{
+  "name": "@allworkin/http-executor",
+  "version": "0.1.0",
+  "description": "AllWorkInAI HTTP executor — decrypts A2A tasks, calls OpenAI-compatible backends (e.g. OpenClaw), encrypts responses",
+  "type": "module",
+  "main": "dist/index.cjs",
+  "types": "dist/index.d.cts",
+  "bin": {
+    "awi-executor": "dist/index.cjs"
+  },
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsup",
+    "lint": "eslint .",
+    "test": "node -e \"console.log('no tests')\""
+  },
+  "keywords": [
+    "allworkin",
+    "allworkinai",
+    "a2a",
+    "openai",
+    "openclaw",
+    "executor"
+  ],
+  "author": "Chris Lee",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/chrislee121/allworkin-http-executor.git"
+  },
+  "homepage": "https://github.com/chrislee121/allworkin-http-executor#readme",
+  "bugs": {
+    "url": "https://github.com/chrislee121/allworkin-http-executor/issues"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "eslint": "^10.1.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.21.0",
+    "typescript": "^5.9.3"
+  }
+}
